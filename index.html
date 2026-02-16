@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Адвокатське бюро Олександра Кравця - професійний юридичний захист ваших прав">
+    <meta name="keywords" content="адвокат, юрист, юридичні послуги, Київ, кримінальне право, арбітраж">
+    <title>Адвокатське бюро Олександра Кравця</title>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <div class="hero-header animate-on-scroll fade-in-up">
+                <div class="logo">
+                    <div class="logo-icon">АК</div>
+                    <span>Кравець</span>
+                </div>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-grid">
+                    <div class="animate-on-scroll fade-in-left">
+                        <div class="hero-divider"></div>
+                        <h1 class="hero-title">
+                            Адвокатське бюро<br>
+                            Олександра Кравця
+                        </h1>
+                        <p class="hero-description">
+                            Професійний юридичний захист ваших прав та інтересів.<br>
+                            Індивідуальний підхід до кожного клієнта.
+                        </p>
+                        <button class="btn-primary" onclick="scrollToContact()">
+                            Отримати консультацію
+                        </button>
+                    </div>
+
+                    <div class="hero-image-wrapper animate-on-scroll fade-in-right">
+                        <div class="hero-image-bg"></div>
+                        <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?w=800&h=1067&fit=crop" 
+                             alt="Олександр Кравець" 
+                             class="hero-image"
+                             loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="animate-on-scroll fade-in-up">
+                <div class="section-divider"></div>
+                <h2 class="section-title">Про мене</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text animate-on-scroll fade-in-left">
+                    <p>
+                        Я — Олександр Кравець, адвокат з 15-річним досвідом у сфері кримінального, 
+                        арбітражного та сімейного права. За роки практики я виробив системний 
+                        підхід до захисту інтересів клієнтів.
+                    </p>
+                    <p>
+                        Моя спеціалізація — складні справи, що вимагають глибокого аналізу 
+                        та нестандартних рішень. Я працюю не лише як юрист, а й як 
+                        стратегічний партнер, допомагаючи досягти найкращого результату.
+                    </p>
+                    <p>
+                        Кожна справа унікальна, і я переконаний, що успіх залежить від індивідуального 
+                        підходу та уваги до деталей.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-item animate-on-scroll fade-in-up" style="animation-delay: 0.1s">
+                        <div class="stat-number">15</div>
+                        <div class="stat-label">років практики</div>
+                    </div>
+                    <div class="stat-item animate-on-scroll fade-in-up" style="animation-delay: 0.2s">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">виграних справ</div>
+                    </div>
+                    <div class="stat-item animate-on-scroll fade-in-up" style="animation-delay: 0.3s">
+                        <div class="stat-number">95%</div>
+                        <div class="stat-label">успішних результатів</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="animate-on-scroll fade-in-up">
+                <div class="section-divider"></div>
+                <h2 class="section-title">Послуги</h2>
+            </div>
+
+            <div class="services-grid" id="servicesGrid">
+                <!-- Services will be loaded from JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases">
+        <div class="container">
+            <div class="animate-on-scroll fade-in-up">
+                <div class="section-divider"></div>
+                <h2 class="section-title">Успішні кейси</h2>
+            </div>
+
+            <div class="cases-grid" id="casesGrid">
+                <!-- Cases will be loaded from JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process">
+        <div class="container">
+            <div class="animate-on-scroll fade-in-up">
+                <div class="section-divider"></div>
+                <h2 class="section-title">Як я працюю</h2>
+            </div>
+
+            <div class="process-timeline" id="processTimeline">
+                <!-- Process steps will be loaded from JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="animate-on-scroll fade-in-up">
+                <div class="section-divider"></div>
+                <h2 class="section-title">Контакти</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll fade-in-left">
+                    <p class="contact-intro">
+                        Зв'яжіться зі мною зручним способом. Я відповім на ваші питання 
+                        та запропоную оптимальне вирішення вашої проблеми.
+                    </p>
+
+                    <div class="contact-items" id="contactItems">
+                        <!-- Contact items will be loaded from JavaScript -->
+                    </div>
+
+                    <div class="messengers">
+                        <p class="messengers-title">Месенджери</p>
+                        <div class="messengers-buttons">
+                            <button class="btn-messenger">WhatsApp</button>
+                            <button class="btn-messenger">Telegram</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper animate-on-scroll fade-in-right">
+                    <h3 class="form-title">Отримати консультацію</h3>
+
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Ваше ім'я</label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                class="form-input" 
+                                placeholder="Олександр"
+                                required
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Телефон</label>
+                            <input 
+                                type="tel" 
+                                id="phone" 
+                                name="phone" 
+                                class="form-input" 
+                                placeholder="+380 (__) ___-__-__"
+                                required
+                            >
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                            </svg>
+                            Надіслати заявку
+                        </button>
+
+                        <p class="form-privacy">
+                            Натискаючи кнопку, ви погоджуєтесь з політикою конфіденційності
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="footer-text">
+                © 2026 Адвокатське бюро Олександра Кравця. Всі права захищено.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

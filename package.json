@@ -1,0 +1,25 @@
+{
+  "name": "law-office-website",
+  "version": "1.0.0",
+  "description": "Адвокатське бюро Олександра Кравця - сучасний лендинг",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'Open index.html in your browser or use Live Server extension in VS Code'",
+    "dev": "echo 'Use Live Server extension in VS Code for development'"
+  },
+  "keywords": [
+    "law",
+    "attorney",
+    "lawyer",
+    "landing-page",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Oleksandr Kravets",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/law-office-website"
+  }
+}
